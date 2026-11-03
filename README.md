@@ -2,7 +2,7 @@
 
 O setor de petróleo, gás natural e combustíveis envolve diferentes dinâmicas de produção, perdas operacionais e comercialização. Compreender como esses fatores evoluem ao longo do tempo e se distribuem geograficamente é importante para identificar concentrações, variações e possíveis pontos de atenção no setor energético brasileiro.
 
-Diante desse cenário, este projeto analisa dados históricos de produção de petróleo e gás natural, queima e perda de gás natural e vendas de combustíveis no Brasil.
+Diante desse cenário, este projeto analisa dados históricos de produção de petróleo e gás natural, queima e perda de gás natural e vendas de combustíveis no Brasil. A análise busca identificar tendências de crescimento, comparar a produção em mar e terra, avaliar a participação dos diferentes combustíveis e segmentos de clientes e investigar as diferenças entre regiões e estados.
 
 ### [Fonte de Dados: ANP - Agência Nacional do Petróleo, Gás Natural e Biocombustíveis](https://dados.gov.br/dados/organizacoes/visualizar/agencia-nacional-do-petroleo-gas-natural-e-biocombustiveis)
 
