@@ -1,8 +1,6 @@
 ### Análise da Produção e Comercialização de Combustíveis no Brasil
 
-Projeto de análise de dados desenvolvido com Python, Pandas e Power BI, com o objetivo de explorar a evolução da produção de petróleo e gás natural, a queima/perda de gás natural e a comercialização de combustíveis no Brasil.
-
-A análise contempla dados históricos de produção, localização da produção, volumes comercializados e segmentos de clientes, utilizando técnicas de tratamento, agregação e visualização de dados para identificar tendências e padrões.
+O setor de petróleo, gás natural e combustíveis envolve diferentes dinâmicas de produção, perdas operacionais e comercialização.
 
 ### [Fonte de Dados: ANP - Agência Nacional do Petróleo, Gás Natural e Biocombustíveis](https://dados.gov.br/dados/organizacoes/visualizar/agencia-nacional-do-petroleo-gas-natural-e-biocombustiveis)
 
