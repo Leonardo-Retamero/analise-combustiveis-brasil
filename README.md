@@ -4,6 +4,8 @@ Projeto de análise de dados desenvolvido com Python, Pandas e Power BI, com o o
 
 A análise contempla dados históricos de produção, localização da produção, volumes comercializados e segmentos de clientes, utilizando técnicas de tratamento, agregação e visualização de dados para identificar tendências e padrões.
 
+### [Fonte de Dados: ANP - Agência Nacional do Petróleo, Gás Natural e Biocombustíveis](https://dados.gov.br/dados/organizacoes/visualizar/agencia-nacional-do-petroleo-gas-natural-e-biocombustiveis)
+
 ### Objetivos
 
 - Analisar a evolução histórica da produção de petróleo e gás natural;
