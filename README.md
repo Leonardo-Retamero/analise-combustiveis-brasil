@@ -1,6 +1,6 @@
 ### Análise da Produção e Comercialização de Combustíveis no Brasil
 
-O setor de petróleo, gás natural e combustíveis envolve diferentes dinâmicas de produção, perdas operacionais e comercialização.
+O setor de petróleo, gás natural e combustíveis envolve diferentes dinâmicas de produção, perdas operacionais e comercialização. Compreender como esses fatores evoluem ao longo do tempo e se distribuem geograficamente é importante para identificar concentrações, variações e possíveis pontos de atenção no setor energético brasileiro.
 
 ### [Fonte de Dados: ANP - Agência Nacional do Petróleo, Gás Natural e Biocombustíveis](https://dados.gov.br/dados/organizacoes/visualizar/agencia-nacional-do-petroleo-gas-natural-e-biocombustiveis)
 
