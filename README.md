@@ -4,6 +4,8 @@ O setor de petróleo, gás natural e combustíveis envolve diferentes dinâmicas
 
 Diante desse cenário, este projeto analisa dados históricos de produção de petróleo e gás natural, queima e perda de gás natural e vendas de combustíveis no Brasil. A análise busca identificar tendências de crescimento, comparar a produção em mar e terra, avaliar a participação dos diferentes combustíveis e segmentos de clientes e investigar as diferenças entre regiões e estados.
 
+Para isso, foram utilizados Python, Pandas e Matplotlib na análise exploratória e no tratamento dos dados, além de Power BI e DAX para a construção de indicadores e dashboards interativos.
+
 ### [Fonte de Dados: ANP - Agência Nacional do Petróleo, Gás Natural e Biocombustíveis](https://dados.gov.br/dados/organizacoes/visualizar/agencia-nacional-do-petroleo-gas-natural-e-biocombustiveis)
 
 ### Objetivos
