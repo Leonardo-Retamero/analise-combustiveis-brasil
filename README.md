@@ -6,6 +6,7 @@ Diante desse cenário, este projeto analisa dados históricos de produção de p
 
 Para isso, foram utilizados Python, Pandas e Matplotlib na análise exploratória e no tratamento dos dados, além de Power BI e DAX para a construção de indicadores e dashboards interativos.
 
+### [Acesse o Dashboard](https://app.powerbi.com/groups/me/reports/a4cf6e06-8e29-458f-8c63-9d34b0760cb2/4c815f0ada6656e097b3?experience=power-bi)
 ### [Fonte de Dados: ANP - Agência Nacional do Petróleo, Gás Natural e Biocombustíveis](https://dados.gov.br/dados/organizacoes/visualizar/agencia-nacional-do-petroleo-gas-natural-e-biocombustiveis)
 
 ### Objetivos
